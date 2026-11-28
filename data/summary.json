@@ -1,0 +1,280 @@
+{
+  "status": "ok",
+  "title": "Canada Cold Chain Exposure Report",
+  "edition": "November 2026",
+  "generated_at": "2026-11-26T03:28:47+00:00",
+  "data_pulled_at": "2026-11-25",
+  "sources": [
+    "Shodan"
+  ],
+  "canada": {
+    "total_services": 1079,
+    "unique_ips": 104,
+    "by_vendor": [
+      {
+        "name": "Dixell",
+        "count": 825
+      },
+      {
+        "name": "Danfoss",
+        "count": 132
+      },
+      {
+        "name": "Copeland",
+        "count": 117
+      },
+      {
+        "name": "CAREL",
+        "count": 5
+      }
+    ],
+    "by_model": [
+      {
+        "name": "Dixell XWEB (generation undetermined)",
+        "count": 825
+      },
+      {
+        "name": "Danfoss AK-SM 800 / 800A / 720 (StoreView)",
+        "count": 132
+      },
+      {
+        "name": "Copeland Site Supervisor",
+        "count": 117
+      },
+      {
+        "name": "CAREL pCOWeb",
+        "count": 5
+      }
+    ],
+    "by_province": [
+      {
+        "name": "Quebec",
+        "count": 869
+      },
+      {
+        "name": "Ontario",
+        "count": 115
+      },
+      {
+        "name": "Saskatchewan",
+        "count": 48
+      },
+      {
+        "name": "Alberta",
+        "count": 24
+      },
+      {
+        "name": "Manitoba",
+        "count": 11
+      },
+      {
+        "name": "British Columbia",
+        "count": 8
+      },
+      {
+        "name": "New Brunswick",
+        "count": 3
+      },
+      {
+        "name": "Other provinces/territories (each <3)",
+        "count": 1
+      }
+    ],
+    "eol": {
+      "count": 825,
+      "pct": 76.5
+    },
+    "firmware": [
+      {
+        "name": "end-of-life model",
+        "count": 825,
+        "pct": 76.5
+      },
+      {
+        "name": "version not visible",
+        "count": 254,
+        "pct": 23.5
+      }
+    ],
+    "network_type": [
+      {
+        "name": "unclassified",
+        "count": 874,
+        "pct": 81.0
+      },
+      {
+        "name": "hosting / cloud",
+        "count": 131,
+        "pct": 12.1
+      },
+      {
+        "name": "business",
+        "count": 43,
+        "pct": 4.0
+      },
+      {
+        "name": "residential",
+        "count": 27,
+        "pct": 2.5
+      },
+      {
+        "name": "cellular",
+        "count": 4,
+        "pct": 0.4
+      }
+    ],
+    "cellular_or_residential_pct": 2.9,
+    "top_cities": [
+      {
+        "name": "Montr\u00e9al",
+        "count": 846
+      },
+      {
+        "name": "Toronto",
+        "count": 104
+      },
+      {
+        "name": "Qu\u00e9bec",
+        "count": 19
+      },
+      {
+        "name": "Saskatoon",
+        "count": 11
+      },
+      {
+        "name": "Calgary",
+        "count": 10
+      },
+      {
+        "name": "Prince Albert",
+        "count": 8
+      },
+      {
+        "name": "Yorkton",
+        "count": 5
+      },
+      {
+        "name": "Edmonton",
+        "count": 5
+      },
+      {
+        "name": "Winnipeg",
+        "count": 4
+      },
+      {
+        "name": "Swift Current",
+        "count": 4
+      },
+      {
+        "name": "Dawson Creek",
+        "count": 4
+      }
+    ],
+    "ports": [
+      {
+        "name": "8080",
+        "count": 41
+      },
+      {
+        "name": "80",
+        "count": 29
+      },
+      {
+        "name": "443",
+        "count": 22
+      },
+      {
+        "name": "4443",
+        "count": 11
+      },
+      {
+        "name": "4433",
+        "count": 5
+      },
+      {
+        "name": "1025",
+        "count": 4
+      },
+      {
+        "name": "8443",
+        "count": 4
+      },
+      {
+        "name": "9090",
+        "count": 3
+      }
+    ]
+  },
+  "comparison": {
+    "note": "Sum of raw per-query Shodan counts (not de-duplicated or classifier-filtered); for scale only.",
+    "CA": 1908,
+    "US": 4417,
+    "FR": 986
+  },
+  "classifier": {
+    "raw_matches": 1911,
+    "kept": 1079,
+    "raw_rows_rejected_by_classifier": 4
+  },
+  "fingerprints": [
+    {
+      "id": "danfoss_ak_sm",
+      "vendor": "Danfoss",
+      "product": "AK-SM 800 / 800A / 720 (StoreView)",
+      "queries": [
+        "http.title:\"StoreView\"",
+        "http.html:\"AK-SM\"",
+        "http.title:\"AK-SM\""
+      ]
+    },
+    {
+      "id": "danfoss_ak_sc",
+      "vendor": "Danfoss",
+      "product": "AK-SC 255 / 355",
+      "queries": [
+        "http.html:\"AK-SC 255\"",
+        "http.html:\"AK-SC 355\"",
+        "http.title:\"AK-SC\""
+      ]
+    },
+    {
+      "id": "copeland_xweb_pro",
+      "vendor": "Copeland",
+      "product": "XWEB Pro (300D / 500D / 500B PRO)",
+      "queries": [
+        "http.title:\"XWEB PRO\"",
+        "http.html:\"XWEB PRO\"",
+        "http.html:\"xweb\" http.html:\"copeland\""
+      ]
+    },
+    {
+      "id": "dixell_xweb",
+      "vendor": "Dixell",
+      "product": "XWEB / XWEB EVO (legacy generations)",
+      "queries": [
+        "http.title:\"XWEB\"",
+        "http.html:\"Dixell\"",
+        "http.title:\"XWEB EVO\""
+      ]
+    },
+    {
+      "id": "copeland_site_supervisor",
+      "vendor": "Copeland",
+      "product": "Site Supervisor / E3",
+      "queries": [
+        "http.title:\"Site Supervisor\"",
+        "http.html:\"Site Supervisor\" http.html:\"Copeland\""
+      ]
+    },
+    {
+      "id": "carel_pcoweb",
+      "vendor": "CAREL",
+      "product": "pCOWeb / boss",
+      "queries": [
+        "http.html:\"pCOWeb\"",
+        "http.title:\"pCOWeb\"",
+        "http.html:\"CAREL\" http.html:\"boss\""
+      ]
+    }
+  ]
+}
